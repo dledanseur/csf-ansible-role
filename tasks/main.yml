@@ -2,10 +2,10 @@
 # Tasks for CSF Configuration
 
 # Include CSF install
-- include: install.yml
+- include_tasks: install.yml
 
 # Include our allow includes
-- include: includes.yml
+- include_tasks: includes.yml
 
 # Include our configs
-- include: configs.yml
+- include_tasks: configs.yml
